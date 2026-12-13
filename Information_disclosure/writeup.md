@@ -126,11 +126,11 @@ wget -r https://0a2200e604f8ba8181f34d95008a0044.web-security-academy.net/.git/
 ```
 Đọc các file tải về thì ta thấy một  commit  bất thường `Remove admin password from config`
 
-Đi ssau vào tìm hiểu commit này ta thấy commit thày thay đổi hai file admin.conf và admin_panel.php
-![alt text](image/21.png)
 
-Đọc file admin.conf thì ta thấy mật khẩu của admin
-![alt text](image/22.png)
+Dùng `git show` để xem sự thay đổi thì ta thấy mật khẩu admin 
+![alt text](image/24.png)
+
+
 
 Việc còn lại là đăng nhập và xóa carlos
 ![alt text](image/23.png)
